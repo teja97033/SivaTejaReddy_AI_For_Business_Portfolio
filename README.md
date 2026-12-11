@@ -51,4 +51,4 @@ Project 7 Chapter 16: Natural Language Processing<br>
 
 ## Link to the Project Notebooks
 
-[View All Projects on Google Drive](YOUR_GOOGLE_DRIVE_LINK)
+[https://drive.google.com/drive/folders/1Uzq_BKc1O7Pqges5IlASz3pY3YcoM6Jj?usp=drive_link]
